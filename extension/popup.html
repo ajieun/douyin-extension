@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>抖音纯净推荐流</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <img class="logo" src="icons/icon128.png" alt="">
+        <div>
+            <h1>抖音纯净推荐流</h1>
+          <p>打开就刷，干净简单</p>
+        </div>
+      </header>
+
+      <main>
+        <div class="quick-actions">
+          <button class="primary-button" id="openFeed" type="button" disabled>
+            一键刷视频
+          </button>
+          <button class="secondary-button" id="openLogin" type="button" disabled>
+            扫码登录抖音
+          </button>
+        </div>
+
+        <section class="control-card">
+          <div class="control-copy">
+            <div class="status-line">
+              <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+              <strong id="stateLabel">已开启</strong>
+            </div>
+            <p id="statusText" role="status" aria-live="polite">正在检查当前页面…</p>
+          </div>
+          <label class="switch" aria-label="开启纯净推荐流">
+            <input id="toggle" type="checkbox" checked disabled aria-label="开启纯净推荐流">
+            <span class="slider" aria-hidden="true"></span>
+          </label>
+        </section>
+
+        <ul class="summary">
+          <li><span>保留</span> 推荐视频、播放控制、滚轮切换</li>
+          <li><span>隐藏</span> 导航、搜索、评论、互动栏、推广</li>
+          <li><span>安全</span> 不读取账号密码或登录凭据</li>
+        </ul>
+
+        <p class="tip" id="tip">点击「一键刷视频」进入，不会接管浏览器新标签页。</p>
+      </main>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
